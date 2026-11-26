@@ -109,7 +109,7 @@ Typical pattern observed:
 Use GitHub Desktop to clone, or:
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/CHE1147-Indoor-PM25-Forecasting.git
+git clone https://github.com/realfrankli/CHE1147-Indoor-PM25-Forecasting.git
 cd CHE1147-Indoor-PM25-Forecasting
 ```
 
